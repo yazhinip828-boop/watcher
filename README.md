@@ -6,3 +6,4 @@ A 2D browser game built with HTML, CSS, and JavaScript Canvas.
 - game.js: Core canvas setup and game logic
 ## Gameplay
 Navigate through 5 levels to reach the exit.
+Collect the required shards in each level.
