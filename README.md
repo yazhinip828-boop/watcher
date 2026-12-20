@@ -17,3 +17,4 @@ Center HUD tracks collected Shards.
 Right HUD displays Status and Controls hints.
 Overlays handle start, pause, level clear, caught, and victory states.
 ## Controls
+Move with Arrow keys or WASD.
