@@ -19,3 +19,4 @@ Overlays handle start, pause, level clear, caught, and victory states.
 ## Controls
 Move with Arrow keys or WASD.
 Pause and resume with P or Escape.
+Restart a run with R.
