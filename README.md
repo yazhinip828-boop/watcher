@@ -7,3 +7,4 @@ A 2D browser game built with HTML, CSS, and JavaScript Canvas.
 ## Gameplay
 Navigate through 5 levels to reach the exit.
 Collect the required shards in each level.
+Avoid hazards and the Watcher while moving.
