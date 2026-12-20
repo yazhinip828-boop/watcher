@@ -15,3 +15,4 @@ Total levels: 5.
 Top header shows current Level and level subtitle.
 Center HUD tracks collected Shards.
 Right HUD displays Status and Controls hints.
+Overlays handle start, pause, level clear, caught, and victory states.
