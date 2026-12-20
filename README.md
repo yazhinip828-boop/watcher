@@ -9,3 +9,4 @@ Navigate through 5 levels to reach the exit.
 Collect the required shards in each level.
 Avoid hazards and the Watcher while moving.
 ## Levels
+Level 1 is titled "The First Watch" with 2 shards to collect.
