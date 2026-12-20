@@ -4,3 +4,4 @@ A 2D browser game built with HTML, CSS, and JavaScript Canvas.
 - index.html: Game shell, HUD, and overlays
 - styles.css: Dark theme styling and color variables
 - game.js: Core canvas setup and game logic
+## Gameplay
