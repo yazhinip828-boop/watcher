@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WATCHER</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="hud">
+      <div class="hud-left">
+        <span class="hud-label">LEVEL</span>
+        <span id="hud-level" class="hud-value">1 / 5</span>
+        <span id="hud-level-name" class="hud-subtitle">The First Watch</span>
+      </div>
+      <div class="hud-center">
+        <span class="hud-label">SHARDS</span>
+        <span id="hud-shards" class="hud-value">0 / 2</span>
+        <span class="hud-divider">|</span>
+        <span class="hud-label">TOTAL</span>
+        <span id="hud-total-shards" class="hud-value">0</span>
+      </div>
+      <div class="hud-right">
+        <span class="hud-label">TIME</span>
+        <span id="hud-time" class="hud-value">00:00.0</span>
+        <button id="btn-restart" type="button" title="Restart from Level 1 (R)">RESTART</button>
+      </div>
+    </header>
+
+    <main id="canvas-wrap">
+      <canvas id="game-canvas" width="960" height="580"></canvas>
+
+      <!-- Title / Start Overlay -->
+      <div id="overlay-start" class="overlay active">
+        <div class="overlay-card">
+          <div class="eye-mark" aria-hidden="true">◉</div>
+          <h1>WATCHER</h1>
+          <p class="tagline">It only moves when you stop.</p>
+          <div class="rules-box">
+            <p><strong>MOVE:</strong> WASD or Arrow Keys</p>
+            <p><strong>SURVIVE:</strong> Keep moving to freeze the Watcher. Collect every glowing shard to unlock the exit.</p>
+            <p><strong>AVOID:</strong> Red hazards and the Watcher itself.</p>
+          </div>
+          <button id="btn-start" type="button" class="primary-btn">ENTER LEVEL 1</button>
+        </div>
+      </div>
+
+      <!-- Lose Overlay -->
+      <div id="overlay-lose" class="overlay">
+        <div class="overlay-card danger">
+          <h2 id="lose-title">CAUGHT</h2>
+          <p id="lose-reason" class="tagline">You stopped. It didn't.</p>
+          <div class="stats-row">
+            <span>Level: <strong id="lose-level">1</strong></span>
+            <span>Total Shards: <strong id="lose-shards">0</strong></span>
+            <span>Time: <strong id="lose-time">00:00.0</strong></span>
+          </div>
+          <button id="btn-retry" type="button" class="primary-btn">RESTART RUN</button>
+        </div>
+      </div>
+
+      <!-- Win Overlay -->
+      <div id="overlay-win" class="overlay">
+        <div class="overlay-card victory">
+          <h2>ESCAPED</h2>
+          <p class="tagline">You outran the Watcher through all five rooms.</p>
+          <div class="stats-row">
+            <span>Total Shards: <strong id="win-shards">20</strong></span>
+            <span>Final Time: <strong id="win-time">00:00.0</strong></span>
+          </div>
+          <button id="btn-play-again" type="button" class="primary-btn">PLAY AGAIN</button>
+        </div>
+      </div>
+    </main>
+
+    <footer id="controls-hint">
+      <span>WASD / Arrows: Move</span>
+      <span>•</span>
+      <span>R: Restart Run</span>
+      <span>•</span>
+      <span id="status-indicator" class="status-safe">WATCHER: FROZEN</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
