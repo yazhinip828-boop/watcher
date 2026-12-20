@@ -12,3 +12,4 @@ Avoid hazards and the Watcher while moving.
 Level 1 is titled "The First Watch" with 2 shards to collect.
 Total levels: 5.
 ## HUD & Display
+Top header shows current Level and level subtitle.
