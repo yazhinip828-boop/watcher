@@ -21,3 +21,4 @@ Move with Arrow keys or WASD.
 Pause and resume with P or Escape.
 Restart a run with R.
 Mute or unmute audio with M.
+Playable in the browser via GitHub Pages.
